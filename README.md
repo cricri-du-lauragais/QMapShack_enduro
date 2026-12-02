@@ -22,7 +22,7 @@ Cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitai
   - "scan25.typ" pour utilisation au dessus de l'IGN scan25
   - "spain.typ" pour utilisation par dessus ortho ou lidar Espagnol
   - "ONF.typ" pour couche forêts ONF.img
-  - "forets.typ" pour forets IGN occitanie
+  - "forets.typ" pour végétation IGN occitanie
   - "courbes.typ" pour courbes_occitanie.img
     
 - légende de la carte [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/Legend.md)
