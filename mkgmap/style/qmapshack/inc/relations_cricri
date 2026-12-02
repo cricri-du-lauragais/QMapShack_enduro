@@ -1,19 +1,18 @@
-(type=boundary | type=multipolygon) & boundary=administrative & name=*
+#(type=boundary | type=multipolygon) & boundary=administrative & name=*
+#{ apply
+#	{
+#		set mkgmap:boundary_name='$(mkgmap:boundary_name)/${name}' | '${name}';
+#	}
+#}
+
+(type=boundary | type=multipolygon) & (boundary=administrative & admin_level=6)
 { apply
-  {
-    set mkgmap:boundary_name='$(mkgmap:boundary_name)/${name}' | '${name}';
-  }
+	{
+    set name='${admin_center}';
+	}
 }
 
-type = boundary & boundary = administrative & admin_level=* 
-{ apply role=admin_centre
-  {
-            set capital = '${admin_level}';
-            add capital = '${admin_level}';
-  }
-}
-
-type = boundary & boundary = administrative & admin_level=8 & population = * 
+(type=boundary | type=multipolygon) & boundary=administrative & admin_level=8 & population = * 
 { apply role=admin_centre
   {
             set population = '${population}';

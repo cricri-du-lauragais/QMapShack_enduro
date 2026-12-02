@@ -1,4 +1,5 @@
-#boundary=administrative & admin_level=8 {name '${name}'} [0x0200 resolution 22 ]
+## departement pour test
+boundary=administrative & admin_level=6 {name '${name}'} [0x11009 resolution 18]
 
 aeroway=airport {name '${name}'} [0x07 default_name="aeroport" resolution 20]
 aeroway=aerodrome {name '${name}'} [0x07 default_name="aerodrome" resolution 21]
