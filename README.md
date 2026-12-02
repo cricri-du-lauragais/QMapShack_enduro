@@ -11,8 +11,8 @@ Cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitai
 - le style **mkgmap** pour faire n'importe quelle région du monde est [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/mkgmap/style/qmapshack)
 - mes cartes vectorielles (France / Espagne / Portugal) sont [ici](https://drive.google.com/drive/folders/1u9BwlJgjlj6ju5V3EXWNfKZ7py4GAkeK?usp=drive_link)
   - **qmapshack_pays.img** inclus TYP qmapshack.typ => carte complète avec fond openstreetmap
-    - végétation transparente avec cricri.typ pour superposition avec par exemple la couche strava heatmap.
-  - **courbes_pays.img** => courbes de niveaux 10m avec typ courbe.typ
+    - végétation transparente avec "scan25.typ" pour superposition avec par exemple la couche strava heatmap.
+  - **courbes_pays.img** => courbes de niveaux 10m avec typ "courbe.typ"
 - les **TYP** qui vont avec les cartes vectorielles [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/vector_maps/TYP)
   - "scan25.typ" pour utilisation au dessus de l'IGN scan25
   - "spain.typ" pour utilisation par dessus ortho ou lidar Espagnol
