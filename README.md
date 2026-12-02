@@ -13,9 +13,18 @@ Cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitai
   - **qmapshack_pays.img** inclus TYP qmapshack.typ => carte complète avec fond openstreetmap
     - végétation transparente avec "scan25.typ" pour superposition avec par exemple la couche strava heatmap.
   - **courbes_pays.img** => courbes de niveaux 10m avec typ "courbe.typ"
+  - **ONF.img** => forêts domaniales et communales gérées par l'ONF en France
+  - **riviere_xxx** => depuis data IGN pour la France
+  - **forets.img** => uniquement région occitanie, couverture sol depuis data IGN
+  - **courbes_occitanie.img** => courbes de niveau depuis data IGN sur région occitanie
+    
 - les **TYP** qui vont avec les cartes vectorielles [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/vector_maps/TYP)
   - "scan25.typ" pour utilisation au dessus de l'IGN scan25
   - "spain.typ" pour utilisation par dessus ortho ou lidar Espagnol
+  - "ONF.typ" pour couche forêts ONF.img
+  - "forets.typ" pour forets IGN occitanie
+  - "courbes.typ" pour courbes_occitanie.img
+    
 - légende de la carte [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/Legend.md)
 - les tags utilisés pour trier les chemins[ ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/choix_chemins.md)
 - les tags utilisés pour définir la difficulté [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/difficult%C3%A9_chemins.md)
