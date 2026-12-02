@@ -11,10 +11,11 @@ Cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitai
 - le style **mkgmap** pour faire n'importe quelle région du monde est [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/mkgmap/style/qmapshack)
 - mes cartes vectorielles (France / Espagne / Portugal) sont [ici](https://drive.google.com/drive/folders/1u9BwlJgjlj6ju5V3EXWNfKZ7py4GAkeK?usp=drive_link)
   - **qmapshack_pays.img** inclus TYP qmapshack.typ => carte complète avec fond openstreetmap
-    - végétation transparente avec cricri.typ pour utiliser le fond et intercaler par exemple la couche strava heatmap.
-  - **fond_pays.img** => uniquement végétation à utiliser en arrière plan en assignant cricri.typ à la carte principale pour rendre la végétation invisible.
+    - végétation transparente avec cricri.typ pour superposition avec par exemple la couche strava heatmap.
   - **courbes_pays.img** => courbes de niveaux 10m avec typ courbe.typ
 - les **TYP** qui vont avec les cartes vectorielles [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/vector_maps/TYP)
+  - "scan25.typ" pour utilisation au dessus de l'IGN scan25
+  - "spain.typ" pour utilisation par dessus ortho ou lidar Espagnol
 - légende de la carte [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/Legend.md)
 - les tags utilisés pour trier les chemins[ ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/choix_chemins.md)
 - les tags utilisés pour définir la difficulté [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/difficult%C3%A9_chemins.md)
