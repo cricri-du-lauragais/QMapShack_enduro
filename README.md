@@ -3,9 +3,11 @@ utiliser **QMapShack** et **BRouter** pour préparer des itinéraires en moto to
 ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/logo.png)
 - documentation de **QMapShack** [ici](https://github.com/Maproom/qmapshack/wiki/DocQuickStartFrench)
 
-**QMapShack** permet d'afficher plusieures couches cartographiques, la première est la couche vectorielle qui va être créée à partir des données **OpenStreetMap**
+**QMapShack** permet d'afficher plusieurs couches cartographiques et de calculer des itinéraires de diverses manières.
 
-cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitaire **mkgmap** qui permet via un style de formater les informations de façon pertinente (comme afficher des symboles rouge pour une difficulté par exemple)
+La première "couche" de carte est la couche vectorielle qui va être créée à partir des données **OpenStreetMap**, elle n'est pas indispensable mais permet de traduire à l'affichage les informations existantes dans **OpenStreetMap** comme par exemple la largeur d'un chemin, sa texture, son niveau de difficulté etc
+
+Cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitaire **mkgmap** qui permet via un style de formater les informations de façon pertinente (comme afficher des symboles rouge pour une difficulté par exemple)
 - le style **mkgmap** pour faire n'importe quelle région du monde est [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/mkgmap/style/qmapshack)
 - mes cartes vectorielles (France / Espagne / Portugal) sont [ici](https://drive.google.com/drive/folders/1u9BwlJgjlj6ju5V3EXWNfKZ7py4GAkeK?usp=drive_link)
 - les **TYP** qui vont avec les cartes vectorielles [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/vector_maps/TYP)
@@ -13,7 +15,7 @@ cette carte vectorielle est au format **GARMIN** et est compilée par l'utilitai
 - les tags utilisés pour trier les chemins[ ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/choix_chemins.md)
 - les tags utilisés pour définir la difficulté [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/difficult%C3%A9_chemins.md)
 
-la couche suivante peut être n'importe quelle carte en ligne comme les cartes **IGN** 1/25000 Française (ou le cadastre, les forêts ONF), ou la carte de chaleur **Strava**, ou encore **Google** ou **Via michelin** parmis la multitude existante.
+la couche suivante peut être n'importe quelle carte en ligne comme les cartes **IGN** 1/25000 Française (ou le cadastre, les forêts ONF), ou la carte de chaleur **Strava**, ou encore **Google** ou **Via michelin** parmi la multitude existante.
 - mes cartes online FR sont [ici](https://github.com/cricri-du-lauragais/QMapShack_enduro/tree/main/online%20maps)
 
 ensuite pour profiter des altitudes / pentes il faut en suivant la documentation **QMapShack** configurer les **DEM**
