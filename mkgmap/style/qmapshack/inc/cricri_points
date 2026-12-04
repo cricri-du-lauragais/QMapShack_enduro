@@ -317,7 +317,7 @@ mkgmap:line2poitype=mid & (highway!=path & ford=yes) [0x6513 default_name "gué"
 ## level 17 = zoom 30 km dernier level pris en compte depuis fichier options (8 levels max possible)
 place=* & mkgmap:country=FRA {set name='${name:fr}'} # nom FR sinon nom
 place=* & mkgmap:country!=FRA {set name='${name:fr}'|'${name:es}'|'${name:pt}'|'${int_name}'} # nom FR ou ES ou PT sinon nom
-place=* {set name='${name|subst:"-=> "}'} # supprime les tirets dans nom de lieu
+place=* {set name='${name|subst:"-=> "}'} # supprime les tirets dans noms de lieu
 
 # ajoute variable nameok aux villes avec bons critères pour exclusion modifs étape suivante
 (place=town|place=village|place=hamlet) & name ~ "^.*'.*$" { add nameok=yes } # avec '
@@ -341,17 +341,22 @@ place=* {set name='${name|subst:"-=> "}'} # supprime les tirets dans nom de lieu
 place=city & capital=yes  { name '${name}' } [0x01a00 resolution 16] # repousse les + petites villes
 place=city & (capital<5)  { name '${name}' } [0x01a00 resolution 16] # repousse les + petites villes
 place=city & admin_level=2 { name '${name}' } [0x01a00 resolution 16] # repousse les + petites villes
-(place=city|place=town) & capital=8  { name '${name}' } [0x11503 resolution 18] # normal
+#(place=city|place=town) & capital=8  { name '${name}' } [0x11503 resolution 18] # normal
 
-(place=city|place=town|place=villag) & postal_code ~ '^\d*.*000.*' {add pref=yes}
-(place=city|place=town|place=villag) & postal_code ~ '^\d*00$' {add souspref=yes}
-(place=town|place=villag) & pref=yes { name '${name}' } [0x01a00 resolution 17] # repousse les + petites villes
+(place=city|place=town) & postal_code ~ '^\d*.*000.*' {add pref=yes}
+(place=city|place=town) & postal_code ~ '^\d*00$' {add souspref=yes}
+(place=city|place=town) & pref=yes { name '${name}' } [0x01a00 resolution 17] # repousse les + petites villes
+place=city & souspref=yes { name '${name}' } [0x11504 resolution 17-17 continue] # petit
+place=city & souspref=yes { name '${name}' } [0x01a00 resolution 18] # repousse les + petites villes
+(place=city|place=town) & capital=7 { name '${name}' } [0x11504 resolution 17-17 continue] # petit
+(place=city|place=town) & capital=7 { name '${name}' } [0x01a00 resolution 18] # repousse les + petites villes
 place=town & souspref=yes { name '${name}' } [0x11504 resolution 17-17 continue] # petit
-place=town & souspref=yes { name '${name}' } [0x01a00 resolution 18] # repousse les + petites villes
+place=town & souspref=yes { name '${name}' } [0x11503 resolution 18-18 continue] # normal
+place=town & souspref=yes { name '${name}' } [0x01a00 resolution 19] # repousse les + petites villes
 
 (place=city|place=town) & (capital=5|capital=6) { name '${name}' } [0x01a00 resolution 17-20 continue] # repousse les + petites villes
 (place=city|place=town) & (capital=5|capital=6) { name '${name}' } [0x11502 resolution 21] # OK grand
-place=city { name '${name}' } [0x11503 resolution 17] # normal
+place=city { name '${name}' } [0x11503 resolution 18] # normal
 
 place=town & population > 10000 & nameok!=yes { name '${debut}${fin}'} [0x11503 resolution 18-18 continue] # normal
 place=town & population > 10000 { name '${name|subst:"Saint=>St"}'} [0x11503 resolution 18-18 continue] # normal

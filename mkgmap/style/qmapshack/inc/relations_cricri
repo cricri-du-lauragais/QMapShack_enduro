@@ -140,13 +140,6 @@ type=route & (route=hiking & network!=*)
  }
 }
 
-(type=multipolygon | type=boundary) & boundary=forest & cdom_frt=OUI
-{ apply
- {
-    set cdom_frt=OUI;
-    add cdom_frt=OUI;
- }
-}
 (type=multipolygon | type=boundary) & boundary=forest
 { apply role=inner
 	{
