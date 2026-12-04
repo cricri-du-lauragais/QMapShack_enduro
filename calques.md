@@ -8,6 +8,5 @@ avec l'IGN 1/25000 ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/b
 avec le cadastre FR ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/008.png)
 avec le satellite IGN FR ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/009.png)
 avec google maps ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/010.png)
-avec Via Michelin ![](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/011.png)
 
 
