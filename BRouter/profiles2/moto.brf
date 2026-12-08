@@ -7,7 +7,6 @@
 #                 - tracktypepenalty
 #                - smoothnesspenalty
 
-
 ---context:global   # following code refers to global config
 assign processUnusedTags 1  # set to true if you want to display all tags in the "data"
 
@@ -18,23 +17,26 @@ assign turnInstructionRoundabouts   = true  # %turnInstructionRoundabouts% | Set
 assign turnInstructionCatchingRange = 4
 assign considerTurnRestrictions true   # turn restrictions are considered
 
+# Technical parameters
+assign pass1coefficient    = 1.3
+
 assign validForBikes true
 assign validForCars true
 assign validForFoot false
 
 # +++ Kinematic model parameters (travel time computation)
-assign totalMass  = 350    # %totalMass% | Mass (in kg) of the bike + biker, for travel time computation | number
-assign maxSpeed   = 150     # %maxSpeed% | Absolute maximum speed (in km/h), for travel time computation | number
-assign S_C_x      = 0.95   # %S_C_x% | Drag coefficient times the reference area (in m^2), for travel time computation | number
+assign totalMass  = 240    # %totalMass% | Mass (in kg) of the bike + biker, for travel time computation | number
+assign maxSpeed   = 110     # %maxSpeed% | Absolute maximum speed (in km/h), for travel time computation | number
+assign S_C_x      = 0.7   # %S_C_x% | Drag coefficient times the reference area (in m^2), for travel time computation | number
 assign C_r        = 0.2   # %C_r% | Rolling resistance coefficient (dimensionless), for travel time computation | number
-assign bikerPower = 40000    # %bikerPower% | Average power (in W) provided by the biker, for travel time computation | number
+assign bikerPower = 8000    # %bikerPower% | Average power (in W) provided by the biker, for travel time computation | number
 
 # Use the following switches to change behaviour
 # (1=yes, 0=no):
 
 assign consider_elevation false # %considerElevation% | Activate to apply a penalty for uphills | boolean
 assign is_wet false # %is_wet% | Activate less dirt track | boolean
-assign prefer_forests true # %prefer_forests% | Enable to prefer forest areas | boolean
+assign prefer_forests false # %prefer_forests% | Enable to prefer forest areas | boolean
 assign avoid_towns false # %avoid_towns% | Enable to avoid urban areas | boolean
 
 # Turn cost definition
@@ -113,7 +115,8 @@ assign excludepenalty
                                         0
 
 assign smoothnesspenalty
-    if smoothness=bad                           then 8
+    if smoothness=intermediate					then 7
+    else if smoothness=bad						then 8
     else if smoothness=very_bad                 then 9
     else if smoothness=horrible                 then 10
     else if smoothness=very_horrible            then 50
@@ -121,13 +124,13 @@ assign smoothnesspenalty
     else                                        0
 
 assign surfacepenalty
-    if surface=ground|dirt|earth|clay|unpaved      then 8
+    if surface=ground|dirt|earth|clay|unpaved      then 100
     else 0
                                                                     
 assign tracktypepenalty
-    if      tracktype=grade1                        then 6
+    if      tracktype=grade1                        then 10
     else if tracktype=grade2|grade3|grade4|grade5   then 100
-    else                                            10
+    else                                            0
 
 # width n'est pas pris en compte par BRouter
 
@@ -156,7 +159,7 @@ assign townpenalty  # ne marche pas bien, prend les sens unique !!!
 
 assign sum_highwaypenalty
   add noforestpenalty
-#  add townpenalty
+  add townpenalty
   add turncost
   add smoothnesspenalty
   add surfacepenalty
@@ -172,9 +175,9 @@ assign costfactor
   add max onewaypenalty accesspenalty
   switch or highway=motorway highway=motorway_link      50
   switch or highway=trunk highway=trunk_link            8
-  switch or highway=primary highway=primary_link        3.00 #1.75
+  switch or highway=primary highway=primary_link        0.50 #1.75
   switch or highway=secondary highway=secondary_link    0
-  switch or highway=tertiary highway=tertiary_link      4.75 #2.75
+  switch or highway=tertiary highway=tertiary_link      1.55 #2.75
   switch    highway=unclassified                        14 #10
   switch    highway=residential                         16 #12
   switch    highway=living_street                       18 #14
